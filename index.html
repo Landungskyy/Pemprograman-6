@@ -1,101 +1,66 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Latihan Web 01</title>
-
-    <style>
-
-        table {
-            border-color: orange;
-        }
-
-        .header {
-            background-color: #ffe5cc;
-        }
-
-        .navigasi {
-            background-color: #d9e8ff;
-        }
-
-        .konten {
-            background-color: #f8cccc;
-        }
-
-        .menu {
-            background-color: #d9ead3;
-        }
-
-        .footer {
-            background-color: #ffe5cc;
-        }
-
-    </style>
+    <title>Form</title>
 </head>
 
 <body>
 
-    <table border="1" width="600">
+<form>
 
-        <!-- HEADER -->
-        <tr>
-            <td colspan="2" height="70" align="center" class="header">
-                HEADER
-            </td>
-        </tr>
+    <fieldset style="width: 450px; height: 280px; overflow-y: scroll;">
 
+        <table>
 
-        <!-- NAVIGASI -->
-        <tr>
-            <td colspan="2" height="40" align="center" class="navigasi">
-                NAVIGASI
-            </td>
-        </tr>
+            <tr>
+                <td>Name:</td>
+                <td>
+                    <input type="text"
+                           placeholder="you name here"
+                           size="35">
+                </td>
+            </tr>
 
+            <tr>
+                <td>Email:</td>
+                <td>
+                    <input type="text"
+                           placeholder="your email here"
+                           size="40">
+                </td>
+            </tr>
 
-        <!-- ISI -->
-        <tr>
-
-            <!-- BAGIAN KIRI -->
-            <td width="400" height="250" valign="top" class="konten">
-
-                <h1>&nbsp;&nbsp;&nbsp;&nbsp;Heading 1</h1>
-
-                <p>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Lorem ipsum dolor sit amet, consectetur <br>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;adipisicing elit, sed do eiusmod tempor <br>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;incididunt ut labore et dolore magna aliqua.
-                </p>
-
-            </td>
-
-
-            <!-- BAGIAN KANAN -->
-            <td width="200" valign="top" class="menu">
-
-                <br><br><br>
-
-                <b>Menu:</b>
-
-                <ul>
-                    <li>Home</li>
-                    <li>Berita</li>
-                    <li>Layanan</li>
-                    <li>Kontak</li>
-                </ul>
-
-            </td>
-
-        </tr>
+            <tr>
+                <td>Address:</td>
+                <td>
+                    <textarea rows="5" cols="25"
+                              style="overflow-y: scroll;">25 Nowhere Street
+Somewhere
+Not Here
+Y2K 5PU
 
 
-        <!-- FOOTER -->
-        <tr>
-            <td colspan="2" height="40" align="center" class="footer">
-                FOOTER
-            </td>
-        </tr>
 
-    </table>
+</textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Postcode:</td>
+                <td>
+                    <input type="text"
+                           placeholder="postal code"
+                           size="20">
+                </td>
+            </tr>
+
+        </table>
+
+        <br><br><br><br><br><br><br><br><br><br>
+
+    </fieldset>
+
+</form>
 
 </body>
 </html>
