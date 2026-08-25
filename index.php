@@ -1,3 +1,10 @@
+
+<?php
+include "koneksi.php";
+
+$skills = mysqli_query($koneksi, "SELECT * FROM skills");
+$projects = mysqli_query($koneksi, "SELECT * FROM projects");
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -62,48 +69,64 @@
             </h2>
         </div>
         <div class="row g-4">
+            <?php while ($skill = mysqli_fetch_assoc($skills)) { ?>
             <div class="col-md-4">
                 <div class="service-card">
                     <div class="service-number">
                     </div>
                     <div class="service-icon">
                         <img 
-                            src="img/cnc.jpeg" 
-                            alt="CNC Automation">
+                            src="img/<?php echo $skill['image']; ?>"
+                            alt="<?php echo $skill['title']; ?>">
                     </div>
                     <h3>
-                        CNC Automation
+                       <?php echo $skill['title']; ?>
                     </h3>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="service-card">
-                    <div class="service-number">  
+            <?php } ?>
+             </div>
+</section>
+
+<section class="services">
+    <div class="container">
+
+        <div class="section-title text-center">
+            <p class="section-label">
+                MY PROJECTS
+            </p>
+
+            <h2>
+                Featured Projects
+            </h2>
+        </div>
+
+        <div class="row g-4">
+
+            <?php while ($project = mysqli_fetch_assoc($projects)) { ?>
+
+                <div class="col-md-4">
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <img 
+                                src="img/<?php echo $project['image']; ?>"
+                                alt="<?php echo $project['title']; ?>">
+                        </div>
+
+                        <h3>
+                            <?php echo $project['title']; ?>
+                        </h3>
+
+                        <p>
+                            <?php echo $project['description']; ?>
+                        </p>
+
                     </div>
-                    <div class="service-icon">
-                        <img 
-                            src="img/elektrik.jpeg" 
-                            alt="Electrical Engineering">
-                    </div>
-                    <h3>
-                        Electrical Engineering
-                    </h3>
                 </div>
-            </div>
-            <div class="col-md-4">
-                <div class="service-card">
-                    <div class="service-number">
-                    </div>
-                    <div class="service-icon">
-                        <img 
-                            src="img/sensor.png" 
-                            alt="Sensor & Instrumentation">
-                    </div>
-                    <h3>
-                        Sensor & Instrumentation
-                    </h3>
-                </div>
-            </div>
+
+            <?php } ?>
+
         </div>
     </div>
 </section>
@@ -132,9 +155,9 @@
                 </button>
             </div>
             <div class="col-md-6">
-                <div class="quick-facts"
-                    <div class="quick-title">
-                        QUICK FACTS
+                <div class="quick-facts">
+                      <div class="quick-title">
+                     QUICK FACTS
                     </div>
                     <!-- FACT 1 -->
                     <div class="fact-item">
