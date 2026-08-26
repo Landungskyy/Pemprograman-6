@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+        }
+        #stopwatch {
+            font-size: 60px;
+            font-weight: bold;
+            margin: 30px;
+        }
+        button {
+            padding: 10px 25px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1></h1>
+    <div id="stopwatch">0</div>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <button onclick="reset()">Reset</button>
+    <script>
+        let detik = 0;
+        let stopwatch = null;
+        function start() {
+            if (stopwatch == null) {
+                stopwatch = setInterval(function() {
+                    detik++;
+                    document.getElementById("stopwatch").textContent = detik;
+                }, 1000);
+            }
+        }
+        function stop() {
+            clearInterval(stopwatch);
+            stopwatch = null;
+        }
+        function reset() {
+            clearInterval(stopwatch);
+            stopwatch = null;
+            detik = 0;
+            document.getElementById("stopwatch").textContent = detik;
+        }
+    </script>
+</body>
+</html>
