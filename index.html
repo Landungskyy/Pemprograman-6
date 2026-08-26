@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title></title>
+    <title>Second Stopwatch</title>
     <style>
         body {
-            text-align: center;
             font-family: Arial, sans-serif;
-            margin-top: 100px;
+            margin-top: 20px;
         }
         #stopwatch {
-            font-size: 60px;
+            font-size: 20px;
             font-weight: bold;
-            margin: 30px;
+            margin-bottom: 10px;
         }
         button {
-            padding: 10px 25px;
-            margin: 5px;
-            font-size: 16px;
-            cursor: pointer;
+            padding: 2px 8px;
+            margin: 2px;
+            font-size: 14px;
         }
     </style>
 </head>
 <body>
-    <h1></h1>
+    
     <div id="stopwatch">0</div>
     <button onclick="start()">Start</button>
     <button onclick="stop()">Stop</button>
     <button onclick="reset()">Reset</button>
+
     <script>
         let detik = 0;
         let stopwatch = null;
+
         function start() {
             if (stopwatch == null) {
                 stopwatch = setInterval(function() {
@@ -38,10 +38,12 @@
                 }, 1000);
             }
         }
+
         function stop() {
             clearInterval(stopwatch);
             stopwatch = null;
         }
+
         function reset() {
             clearInterval(stopwatch);
             stopwatch = null;
