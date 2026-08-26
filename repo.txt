@@ -1,25 +1,32 @@
 REPOSITORY INFORMATION
 
 Repository Name: Pemprograman-6
-GitHub: https://github.com/Landungskyy/Pemprograman-6.git
-Branch: Web-Bootstrap
+GitHub Repository: https://github.com/Landungskyy/Pemprograman-6.git
+Branch: Web-JS
 
 Project Name: Personal Portfolio Website
 
 Description:
-Personal portfolio website showcasing personal profile, technical skills, featured projects, about section, contact information, and social media links.
+Personal portfolio website developed using HTML, CSS, Bootstrap, and JavaScript. This version is a modification of the previous Web-Bootstrap portfolio by adding JavaScript functionality and Chart.js.
+
+Features:
+- Active navigation menu
+- Smooth scrolling navigation
+- Chart.js visualization
+- Responsive portfolio layout
 
 Technologies:
 - HTML5
 - CSS3
-- Bootstrap 5
+- Bootstrap 5.3.3
 - JavaScript
+- Chart.js
 
 Main Files:
 - index.html
 - style.css
+- js/chart.js
 - img/
-- js/
 
 GitHub Branch:
-Web-Bootstrap
+Web-JS
