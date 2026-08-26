@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+ 
+</head>
+
+<body>
+    <script>
+        let angka1 = prompt("Masukkan angka 1:");
+        let angka2 = prompt("Masukkan angka 2:");
+        let operator = prompt("Masukkan operator (+, -, *, /):");
+    let hasil;
+    if (isNaN(angka1) || isNaN(angka2)){
+        alert("Invalid! Masukkan angka yang benar.");
+    }
+        if (operator == "+") 
+            hasil = Number(angka1) + Number(angka2);
+         if (operator == "-") 
+            hasil = Number(angka1) - Number(angka2);
+        if (operator == "*") {
+            hasil = Number(angka1) * Number(angka2);
+        }
+         if (operator == "/") {
+            hasil = Number(angka1) / Number(angka2);
+        }
+        alert("Hasil :" + hasil);
+    
+    </script>
+</body>
+</html>
