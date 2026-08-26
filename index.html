@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <h1>To-Do List</h1>
+    <input type="text" id="todoInput" placeholder="Tulis tugas...">
+    <button onclick="tambahTugas()">Tambah</button>
+    <ul id="todoList">
+    </ul>
+    <script>
+
+        function tambahTugas() {
+            let tugas = document.getElementById("todoInput").value;
+            if (tugas == "") {
+                alert("Tugas belum diisi!");
+                return;
+            }
+            let item = document.createElement("li");
+            item.textContent = tugas;
+            document.getElementById("todoList").appendChild(item);
+            document.getElementById("todoInput").value = "";
+        }
+
+    </script>
+
+</body>
+</html>
