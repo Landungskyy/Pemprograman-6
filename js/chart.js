@@ -7,11 +7,11 @@ new Chart(ctx, {
             "CNC Automation",
             "Electrical Engineering",
             "Instrumentation",
-            "JavaScript"
+            "Mechanical engineering"
         ],
         datasets: [{
             label: "Skill Level",
-            data: [85, 80, 75, 70]
+            data: [80, 65, 70, 50]
         }]
     },
     options: {
