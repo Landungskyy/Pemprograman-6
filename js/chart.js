@@ -1,19 +1,16 @@
 const ctx = document.getElementById("skillChart");
 
-new Chart(ctx, {
+window.skillChart = new Chart(ctx, {
     type: "bar",
+
     data: {
-        labels: [
-            "CNC Automation",
-            "Electrical Engineering",
-            "Instrumentation",
-            "Mechanical engineering"
-        ],
+        labels: skillLabels,
         datasets: [{
             label: "Skill Level",
-            data: [80, 65, 70, 50]
+            data: skillValues
         }]
     },
+
     options: {
         responsive: true,
         scales: {
@@ -24,3 +21,23 @@ new Chart(ctx, {
         }
     }
 });
+
+window.updateSkillChart = function () {
+    fetch("get_skills.php?time=" + Date.now(), {
+        cache: "no-store"
+    })
+    .then(response => response.json())
+    .then(data => {
+
+        window.skillChart.data.labels =
+            data.map(skill => skill.name);
+
+        window.skillChart.data.datasets[0].data =
+            data.map(skill => skill.value);
+
+        window.skillChart.update();
+    })
+    .catch(error => {
+        console.log("Error:", error);
+    });
+};
